@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serene Spa — Restore Your Balance, Renew Your Spirit</title>
+<meta name="description" content="Serene Spa is a boutique day spa offering massage, facials, body treatments and nail care. Book your appointment online today.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%237C9885'/%3E%3Cpath d='M12 6c1.5 2 3 3.6 3 6a3 3 0 1 1-6 0c0-2.4 1.5-4 3-6Z' fill='%23FBF9F4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============================= HEADER / NAV ============================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="logo" data-link>Serene<span>Spa</span></a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link" data-route="home" data-link>Home</a></li>
+        <li><a href="#about" class="nav-link" data-route="about" data-link>About Us</a></li>
+        <li><a href="#services" class="nav-link" data-route="services" data-link>Services</a></li>
+        <li><a href="#gallery" class="nav-link" data-route="gallery" data-link>Gallery</a></li>
+        <li><a href="#book" class="nav-link nav-cta" data-route="book" data-link>Book Appointment</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim"></div>
+
+<main id="main" tabindex="-1">
+
+<!-- ============================================================ -->
+<!-- ============================= HOME ========================== -->
+<!-- ============================================================ -->
+<section id="home" class="page" data-page="home">
+
+  <section class="hero">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1920&q=80" srcset="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80 800w, https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1200&q=80 1200w, https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1920&q=80 1920w" sizes="100vw" alt="" aria-hidden="true">
+      <div class="hero-scrim"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="eyebrow eyebrow-light">Boutique Day Spa</p>
+      <h1 class="hero-title">Restore Your Balance,<br>Renew Your Spirit</h1>
+      <p class="hero-sub">Escape the everyday in our tranquil sanctuary — expert therapists, botanical rituals, and treatments designed to melt tension away.</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn btn-primary" data-link>Book Appointment</a>
+        <a href="#services" class="btn btn-outline btn-outline-light" data-link>Explore Services</a>
+      </div>
+      <ul class="hero-trust" aria-label="Why guests choose us">
+        <li><svg class="icon" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21 9.27l-4.5 4.4 1.06 6.2L12 16.9l-5.56 3-1.06-6.2L1 9.27l6.1-1L12 2z"/></svg> 4.9 · 500+ Reviews</li>
+        <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg> Open 7 Days</li>
+        <li><svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.4-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.4 6c-2.4 4.4-9.4 9-9.4 9z"/></svg> Licensed Therapists</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FEATURE STRIP -->
+  <section class="section section-tight">
+    <div class="container feature-strip">
+      <div class="feature">
+        <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M12 3c2 2.6 4 5.2 4 8a4 4 0 1 1-8 0c0-2.8 2-5.4 4-8z"/></svg>
+        <h3>Natural Ingredients</h3>
+        <p>Botanical oils and organic products for every treatment.</p>
+      </div>
+      <div class="feature">
+        <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.4-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.4 6c-2.4 4.4-9.4 9-9.4 9z"/></svg>
+        <h3>Expert Therapists</h3>
+        <p>Certified professionals with years of hands-on experience.</p>
+      </div>
+      <div class="feature">
+        <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <h3>Flexible Booking</h3>
+        <p>Reserve online in seconds, reschedule anytime with ease.</p>
+      </div>
+      <div class="feature">
+        <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21 9.27l-4.5 4.4 1.06 6.2L12 16.9l-5.56 3-1.06-6.2L1 9.27l6.1-1L12 2z"/></svg>
+        <h3>5-Star Experience</h3>
+        <p>Rated 4.9/5 by over 500 happy guests and counting.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Signature Treatments</p>
+          <h2>Discover Your Ritual</h2>
+        </div>
+        <a href="#services" class="btn btn-ghost" data-link>View All Services <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Therapist performing a Swedish relaxation massage" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Swedish Massage</h3>
+            <p>Gentle, flowing strokes to ease tension and calm the mind.</p>
+            <div class="card-meta"><span>60 min</span><span class="price">$95</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Guest receiving a rejuvenating facial treatment" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Luminous Facial</h3>
+            <p>A radiance-boosting ritual for clear, glowing skin.</p>
+            <div class="card-meta"><span>60 min</span><span class="price">$110</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Hot stone massage therapy in progress" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Hot Stone Therapy</h3>
+            <p>Warmed volcanic stones melt away deep muscle tension.</p>
+            <div class="card-meta"><span>90 min</span><span class="price">$145</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1696841212541-449ca29397cc?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1696841212541-449ca29397cc?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1696841212541-449ca29397cc?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1696841212541-449ca29397cc?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Couple enjoying a side-by-side spa massage" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Couples Retreat</h3>
+            <p>A shared massage experience in a private suite for two.</p>
+            <div class="card-meta"><span>90 min</span><span class="price">$260</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section">
+    <div class="container editorial-split">
+      <div class="editorial-media">
+        <img src="https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=480&q=80 480w, https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=700&q=80 700w, https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width: 860px) 100vw, 45vw" alt="Elegant, softly lit spa interior with candles and linen" loading="lazy" width="900" height="1100">
+      </div>
+      <div class="editorial-text">
+        <p class="eyebrow">Why Serene Spa</p>
+        <h2>A Sanctuary Built Around You</h2>
+        <p>We believe wellness should never feel rushed. Every visit to Serene Spa is an unhurried, personal experience — from the moment you step through our doors to your last breath of calm before you leave.</p>
+        <ul class="check-list">
+          <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Private treatment suites for total relaxation</li>
+          <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Certified, continuously trained therapists</li>
+          <li><svg class="icon" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Clean, organic and cruelty-free products</li>
+        </ul>
+        <a href="#about" class="btn btn-outline" data-link>Learn More About Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section-inverse">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow eyebrow-light">Guest Reviews</p>
+        <h2>Loved by Our Guests</h2>
+      </div>
+      <div class="grid grid-3">
+        <figure class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"Hands down the most relaxing afternoon I've had in years. The hot stone massage was pure bliss and the staff were so attentive."</blockquote>
+          <figcaption>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="" aria-hidden="true" loading="lazy" width="48" height="48">
+            <div><span class="t-name">Margaret L.</span><span class="t-role">Regular Guest</span></div>
+          </figcaption>
+        </figure>
+        <figure class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"Booking online was effortless and the facial left my skin glowing for a week. This is now my monthly self-care ritual."</blockquote>
+          <figcaption>
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=100&q=80" alt="" aria-hidden="true" loading="lazy" width="48" height="48">
+            <div><span class="t-name">Priya K.</span><span class="t-role">First-Time Visitor</span></div>
+          </figcaption>
+        </figure>
+        <figure class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"My partner and I did the couples retreat for our anniversary. Private, quiet, and beautifully done — we're already booking our next visit."</blockquote>
+          <figcaption>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="" aria-hidden="true" loading="lazy" width="48" height="48">
+            <div><span class="t-name">Daniel R.</span><span class="t-role">Anniversary Visit</span></div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div>
+        <h2>Ready to Feel Renewed?</h2>
+        <p>Reserve your spot today — same-week appointments available.</p>
+      </div>
+      <a href="#book" class="btn btn-primary btn-lg" data-link>Book Your Appointment</a>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- ============================= ABOUT ========================= -->
+<!-- ============================================================ -->
+<section id="about" class="page" data-page="about" hidden>
+
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">About Us</p>
+      <h1>Our Story, Our Passion</h1>
+      <p class="page-header-sub">Serene Spa was founded on a simple belief: everyone deserves a place to slow down, breathe, and be cared for.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container editorial-split editorial-split-reverse">
+      <div class="editorial-media">
+        <img src="https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=480&q=80 480w, https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=700&q=80 700w, https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width: 860px) 100vw, 45vw" alt="Calm spa interior with candles and soft textiles" loading="lazy" width="900" height="1100">
+      </div>
+      <div class="editorial-text">
+        <p class="eyebrow">Since 2012</p>
+        <h2>A Decade of Devoted Care</h2>
+        <p>What began as a single treatment room has grown into Meadowbrook's most trusted day spa — but our mission has never changed. We opened Serene Spa to bring thoughtful, personalized wellness to our community, blending time-honored techniques with modern comfort.</p>
+        <p>Every therapist on our team is licensed, background-checked, and trained continuously in the latest massage, skincare and body-treatment techniques. We source our oils, scrubs and serums from small, sustainable producers because what touches your skin matters to us as much as it matters to you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat"><span class="stat-num">13+</span><span class="stat-label">Years in Business</span></div>
+        <div class="stat"><span class="stat-num">28k+</span><span class="stat-label">Treatments Given</span></div>
+        <div class="stat"><span class="stat-num">9</span><span class="stat-label">Licensed Therapists</span></div>
+        <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">Average Rating</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow">Our Values</p>
+        <h2>What We Stand For</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="value-card">
+          <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M12 3c2 2.6 4 5.2 4 8a4 4 0 1 1-8 0c0-2.8 2-5.4 4-8z"/></svg>
+          <h3>Natural &amp; Sustainable</h3>
+          <p>Organic, cruelty-free products sourced from small growers we trust.</p>
+        </div>
+        <div class="value-card">
+          <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.4-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.4 6c-2.4 4.4-9.4 9-9.4 9z"/></svg>
+          <h3>Genuine Care</h3>
+          <p>Every treatment is tailored to you — never rushed, never generic.</p>
+        </div>
+        <div class="value-card">
+          <svg class="icon icon-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Uncompromising Quality</h3>
+          <p>Rigorously trained therapists and hygienic, private treatment suites.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow">Meet the Team</p>
+        <h2>The Hands You Can Trust</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="team-card">
+          <img src="https://images.unsplash.com/photo-1531750026848-8ada78f641c2?auto=format&fit=crop&w=500&q=80" srcset="https://images.unsplash.com/photo-1531750026848-8ada78f641c2?auto=format&fit=crop&w=280&q=80 280w, https://images.unsplash.com/photo-1531750026848-8ada78f641c2?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1531750026848-8ada78f641c2?auto=format&fit=crop&w=500&q=80 500w" sizes="(max-width: 768px) 45vw, (max-width: 1024px) 30vw, 260px" alt="Portrait of Elena Marchetti, lead massage therapist" loading="lazy" width="500" height="560">
+          <h3>Elena Marchetti</h3>
+          <p class="team-role">Lead Massage Therapist</p>
+          <p>12 years of experience in deep tissue and sports recovery massage.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://images.unsplash.com/photo-1562337404-3044c84ac061?auto=format&fit=crop&w=500&q=80" srcset="https://images.unsplash.com/photo-1562337404-3044c84ac061?auto=format&fit=crop&w=280&q=80 280w, https://images.unsplash.com/photo-1562337404-3044c84ac061?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1562337404-3044c84ac061?auto=format&fit=crop&w=500&q=80 500w" sizes="(max-width: 768px) 45vw, (max-width: 1024px) 30vw, 260px" alt="Portrait of Kenji Sato, wellness therapist" loading="lazy" width="500" height="560">
+          <h3>Kenji Sato</h3>
+          <p class="team-role">Wellness &amp; Shiatsu Therapist</p>
+          <p>Specialist in shiatsu and traditional Japanese relaxation techniques.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://images.unsplash.com/photo-1607990283143-e81e7a2c9349?auto=format&fit=crop&w=500&q=80" srcset="https://images.unsplash.com/photo-1607990283143-e81e7a2c9349?auto=format&fit=crop&w=280&q=80 280w, https://images.unsplash.com/photo-1607990283143-e81e7a2c9349?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1607990283143-e81e7a2c9349?auto=format&fit=crop&w=500&q=80 500w" sizes="(max-width: 768px) 45vw, (max-width: 1024px) 30vw, 260px" alt="Portrait of Amara Osei, esthetician" loading="lazy" width="500" height="560">
+          <h3>Amara Osei</h3>
+          <p class="team-role">Senior Esthetician</p>
+          <p>Skincare expert focused on botanical, results-driven facial treatments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div>
+        <h2>Come Experience Serene Spa</h2>
+        <p>We'd love to welcome you for your first visit.</p>
+      </div>
+      <a href="#book" class="btn btn-primary btn-lg" data-link>Book Your Appointment</a>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- ============================= SERVICES ======================= -->
+<!-- ============================================================ -->
+<section id="services" class="page" data-page="services" hidden>
+
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Our Services</p>
+      <h1>Treatments &amp; Pricing</h1>
+      <p class="page-header-sub">From deep tissue massage to luminous facials, every treatment is customized to your needs.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-4">
+
+        <article class="card service-card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Swedish relaxation massage" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Swedish Massage</h3>
+            <p>Long, flowing strokes to relax the body and calm the nervous system. Perfect for first-time visitors.</p>
+            <div class="card-meta"><span>60 min</span><span class="price">$95</span></div>
+            <a href="#book" class="btn btn-outline btn-block" data-link>Book This</a>
+          </div>
+        </article>
+
+        <article class="card service-card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Deep tissue massage therapy" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Deep Tissue Massage</h3>
+            <p>Firm, targeted pressure to release chronic tension in muscles and connective tissue.</p>
+            <div class="card-meta"><span>75 min</span><span class="price">$120</span></div>
+            <a href="#book" class="btn btn-outline btn-block" data-link>Book This</a>
+          </div>
+        </article>
+
+        <article class="card service-card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Hot stone massage therapy" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Hot Stone Therapy</h3>
+            <p>Warmed volcanic stones combined with massage to melt away deep-seated tension.</p>
+            <div class="card-meta"><span>90 min</span><span class="price">$145</span></div>
+            <a href="#book" class="btn btn-outline btn-block" data-link>Book This</a>
+          </div>
+        </article>
+
+        <article class="card service-card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Luminous facial treatment" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Luminous Facial</h3>
+            <p>A radiance-boosting facial with cleansing, exfoliation, mask and gentle massage.</p>
+            <div class="card-meta"><span>60 min</span><span class="price">$110</span></div>
+            <a href="#book" class="btn btn-outline btn-block" data-link>Book This</a>
+          </div>
+        </article>
+
+        <article class="card service-card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Aromatherapy ritual with essential oils" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Aromatherapy Ritual</h3>
+            <p>A full-body massage using custom-blended essential oils to soothe body and mind.</p>
+            <div class="card-meta"><span>60 min</span><span class="price">$100</span></div>
+            <a href="#book" class="btn btn-outline btn-block" data-link>Book This</a>
+          </div>
+        </article>
+
+        <article class="card service-card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Body scrub and wrap treatment" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Signature Body Scrub &amp; Wrap</h3>
+            <p>An exfoliating scrub followed by a hydrating wrap that leaves skin silky smooth.</p>
+            <div class="card-meta"><span>75 min</span><span class="price">$130</span></div>
+            <a href="#book" class="btn btn-outline btn-block" data-link>Book This</a>
+          </div>
+        </article>
+
+        <article class="card service-card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Manicure and pedicure treatment" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Deluxe Manicure &amp; Pedicure</h3>
+            <p>Nail shaping, cuticle care, exfoliation and polish for hands and feet.</p>
+            <div class="card-meta"><span>90 min</span><span class="price">$85</span></div>
+            <a href="#book" class="btn btn-outline btn-block" data-link>Book This</a>
+          </div>
+        </article>
+
+        <article class="card service-card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1696841212541-449ca29397cc?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1696841212541-449ca29397cc?auto=format&fit=crop&w=400&q=80 400w, https://images.unsplash.com/photo-1696841212541-449ca29397cc?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1696841212541-449ca29397cc?auto=format&fit=crop&w=800&q=80 800w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 300px" alt="Couples retreat massage for two" loading="lazy" width="800" height="600"></div>
+          <div class="card-body">
+            <h3>Couples Retreat</h3>
+            <p>A side-by-side massage experience for two in a private, candlelit suite.</p>
+            <div class="card-meta"><span>90 min</span><span class="price">$260</span></div>
+            <a href="#book" class="btn btn-outline btn-block" data-link>Book This</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="note-banner">
+        <svg class="icon icon-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <p>Prices shown are per person and may vary by therapist seniority. Gratuity not included. Please arrive 15 minutes early for your first visit to complete a brief intake form.</p>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- ============================= GALLERY ========================= -->
+<!-- ============================================================ -->
+<section id="gallery" class="page" data-page="gallery" hidden>
+
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Gallery</p>
+      <h1>A Glimpse Inside Serene Spa</h1>
+      <p class="page-header-sub">Explore our treatment rooms, rituals and relaxation spaces.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1600&q=85" data-caption="Swedish massage treatment">
+          <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Swedish massage treatment" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=1600&q=85" data-caption="Spa relaxation lounge">
+          <img src="https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1611920630418-f587fdc3bf94?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Spa relaxation lounge" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=1600&q=85" data-caption="Candlelit treatment suite">
+          <img src="https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Candlelit treatment suite" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=85" data-caption="Facial treatment in progress">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Facial treatment in progress" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=1600&q=85" data-caption="Manicure and nail care station">
+          <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Manicure and nail care station" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=1600&q=85" data-caption="Aromatherapy oils and botanicals">
+          <img src="https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1745327883508-b6cd32e5dde5?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Aromatherapy oils and botanicals" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1767884161044-e75de514a2a3?auto=format&fit=crop&w=1600&q=85" data-caption="Zen candles and stones">
+          <img src="https://images.unsplash.com/photo-1767884161044-e75de514a2a3?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1767884161044-e75de514a2a3?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1767884161044-e75de514a2a3?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1767884161044-e75de514a2a3?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Zen candles and stones" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1611920629515-3f76f8c36b37?auto=format&fit=crop&w=1600&q=85" data-caption="Treatment room with fresh linens">
+          <img src="https://images.unsplash.com/photo-1611920629515-3f76f8c36b37?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1611920629515-3f76f8c36b37?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1611920629515-3f76f8c36b37?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1611920629515-3f76f8c36b37?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Treatment room with fresh linens" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1600&q=85" data-caption="Deep tissue massage session">
+          <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Deep tissue massage session" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1598901986949-f593ff2a31a6?auto=format&fit=crop&w=1600&q=85" data-caption="Facial serum application">
+          <img src="https://images.unsplash.com/photo-1598901986949-f593ff2a31a6?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1598901986949-f593ff2a31a6?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1598901986949-f593ff2a31a6?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1598901986949-f593ff2a31a6?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Facial serum application" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1511803574983-43bf1f387ece?auto=format&fit=crop&w=1600&q=85" data-caption="Elegant nail care detail">
+          <img src="https://images.unsplash.com/photo-1511803574983-43bf1f387ece?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1511803574983-43bf1f387ece?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1511803574983-43bf1f387ece?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1511803574983-43bf1f387ece?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Elegant nail care detail" loading="lazy" width="600" height="450">
+        </button>
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1600&q=85" data-caption="Hot stone massage therapy">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=320&q=80 320w, https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=80 600w" sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 280px" alt="Hot stone massage therapy" loading="lazy" width="600" height="450">
+        </button>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- ============================= BOOK ========================= -->
+<!-- ============================================================ -->
+<section id="book" class="page" data-page="book" hidden>
+
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Book Appointment</p>
+      <h1>Reserve Your Escape</h1>
+      <p class="page-header-sub">Fill out the form below and our front desk will confirm your appointment shortly.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container booking-layout">
+
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="fullName">Full Name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+            <p class="field-error" id="err-fullName" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="field-error" id="err-email" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="phone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="(555) 123-4567">
+            <p class="field-error" id="err-phone" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="service">Select Service <span class="req" aria-hidden="true">*</span></label>
+            <select id="service" name="service" required>
+              <option value="">Choose a treatment</option>
+              <option>Swedish Massage — $95</option>
+              <option>Deep Tissue Massage — $120</option>
+              <option>Hot Stone Therapy — $145</option>
+              <option>Luminous Facial — $110</option>
+              <option>Aromatherapy Ritual — $100</option>
+              <option>Signature Body Scrub &amp; Wrap — $130</option>
+              <option>Deluxe Manicure &amp; Pedicure — $85</option>
+              <option>Couples Retreat — $260</option>
+            </select>
+            <p class="field-error" id="err-service" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="date">Preferred Date <span class="req" aria-hidden="true">*</span></label>
+            <input type="date" id="date" name="date" required>
+            <p class="field-error" id="err-date" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="time">Preferred Time <span class="req" aria-hidden="true">*</span></label>
+            <input type="time" id="time" name="time" required>
+            <p class="field-error" id="err-time" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="notes">Special Requests <span class="optional">(optional)</span></label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Let us know about allergies, preferred pressure, or anything else we should know."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Confirm Booking</button>
+        <p class="form-hint">This is a request — our team will contact you to confirm availability.</p>
+
+        <div class="form-success" id="formSuccess" hidden role="status">
+          <svg class="icon icon-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Request Received!</h3>
+          <p>Thank you, <span id="successName">friend</span>. We'll reach out shortly to confirm your appointment.</p>
+          <button type="button" class="btn btn-outline" id="bookAnother">Book Another Appointment</button>
+        </div>
+      </form>
+
+      <aside class="booking-info">
+        <div class="info-card">
+          <h3>Visit Us</h3>
+          <ul class="info-list">
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.4-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.4 6c-2.4 4.4-9.4 9-9.4 9z"/><circle cx="12" cy="10.5" r="2" fill="var(--color-bg)"/></svg> 482 Willow Creek Lane, Meadowbrook, CA 94523</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><path d="M4 5c0-1 1-1.5 1.7-1l2.6 1.9c.6.4.8 1.2.4 1.9l-1 1.7a11 11 0 0 0 5.8 5.8l1.7-1c.7-.4 1.5-.2 1.9.4l1.9 2.6c.5.7 0 1.7-1 1.7C10.5 20 4 13.5 4 5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg> (555) 128-4400</li>
+            <li><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 6.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg> hello@serenespa.com</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>Hours</h3>
+          <ul class="hours-list">
+            <li><span>Mon – Fri</span><span>9:00 AM – 8:00 PM</span></li>
+            <li><span>Saturday</span><span>9:00 AM – 6:00 PM</span></li>
+            <li><span>Sunday</span><span>10:00 AM – 5:00 PM</span></li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>Good to Know</h3>
+          <p>Please arrive 15 minutes early for new-guest paperwork. Cancellations require 24-hour notice to avoid a fee.</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+</section>
+
+</main>
+
+<!-- ============================================================ -->
+<!-- ============================= FOOTER ========================= -->
+<!-- ============================================================ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <p class="logo footer-logo">Serene<span>Spa</span></p>
+      <p class="footer-tag">A boutique day spa devoted to unhurried, personal wellness.</p>
+      <div class="social-links" aria-label="Social media">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Serene Spa on Instagram"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1"/></svg></a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Serene Spa on Facebook"><svg class="icon" viewBox="0 0 24 24"><path d="M14 9h2.5V6H14c-1.9 0-3.5 1.6-3.5 3.5V11H8v3h2.5v6H14v-6h2.3l.7-3h-3V9.7c0-.4.3-.7.7-.7z"/></svg></a>
+        <a href="https://wa.me/15551284400" target="_blank" rel="noopener" aria-label="Message Serene Spa on WhatsApp"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.8-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 8.7c.2-.5.5-.5.8-.5h.6c.2 0 .4 0 .6.5l.7 1.7c.1.3 0 .5-.1.6l-.5.6c-.1.2-.2.3 0 .6.3.5 1.6 1.9 2.4 2.2.3.1.4 0 .6-.1l.6-.6c.2-.2.4-.2.6-.1l1.6.9c.2.1.4.3.3.6-.2.9-1.2 1.4-2 1.4-1.5 0-4-1.4-5.6-3.4-1-1.2-1.5-2.5-1.6-3.5 0-.6.1-1.1.4-1.5z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="#home" data-link>Home</a></li>
+        <li><a href="#about" data-link>About Us</a></li>
+        <li><a href="#services" data-link>Services</a></li>
+        <li><a href="#gallery" data-link>Gallery</a></li>
+        <li><a href="#book" data-link>Book Appointment</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Visit</h5>
+      <ul>
+        <li>482 Willow Creek Lane</li>
+        <li>Meadowbrook, CA 94523</li>
+        <li><a href="tel:+15551284400">(555) 128-4400</a></li>
+        <li><a href="mailto:hello@serenespa.com">hello@serenespa.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Hours</h5>
+      <ul>
+        <li>Mon – Fri: 9:00 AM – 8:00 PM</li>
+        <li>Saturday: 9:00 AM – 6:00 PM</li>
+        <li>Sunday: 10:00 AM – 5:00 PM</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span id="year"></span> Serene Spa. All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">
+    <svg class="icon" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <figure class="lightbox-figure">
+    <img id="lightboxImg" src="" alt="">
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
