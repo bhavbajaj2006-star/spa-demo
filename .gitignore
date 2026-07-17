@@ -1,0 +1,7 @@
+# Staging folder — raw source photos, not used by the published site
+client-photos/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log

@@ -30,11 +30,11 @@
     });
 
     var titles = {
-      home: 'Serene Spa — Restore Your Balance, Renew Your Spirit',
-      about: 'Serene Spa — About Us',
-      services: 'Serene Spa — Services & Pricing',
-      gallery: 'Serene Spa — Gallery',
-      book: 'Serene Spa — Book Appointment'
+      home: 'Harmony Hands Massage & Spa — Restore Your Balance, Renew Your Spirit',
+      about: 'Harmony Hands Massage & Spa — About Us',
+      services: 'Harmony Hands Massage & Spa — Services & Pricing',
+      gallery: 'Harmony Hands Massage & Spa — Gallery',
+      book: 'Harmony Hands Massage & Spa — Book Appointment'
     };
     document.title = titles[route];
 
@@ -173,6 +173,10 @@
     var dateInput = document.getElementById('date');
     if (dateInput) { dateInput.setAttribute('min', todayISO()); }
 
+    var submitBtn = document.getElementById('submitBtn');
+    var formError = document.getElementById('formError');
+    var FORM_ENDPOINT = 'https://formsubmit.co/ajax/perryskenzie@gmail.com';
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var data = {
@@ -190,15 +194,56 @@
         return;
       }
 
-      successName.textContent = data.fullName.trim().split(' ')[0];
-      form.querySelectorAll('.field, button[type="submit"], .form-hint').forEach(function (el) { el.style.display = 'none'; });
-      successPanel.hidden = false;
+      // Build the payload emailed to the spa
+      var payload = {
+        Name: data.fullName.trim(),
+        Email: data.email.trim(),
+        Phone: data.phone.trim(),
+        Service: data.service,
+        Date: data.date,
+        Time: data.time,
+        'Special Requests': form.notes.value.trim() || '—',
+        _subject: 'New Booking Request — Harmony Hands Massage & Spa',
+        _template: 'table',
+        _captcha: 'false',
+        _replyto: data.email.trim()
+      };
+
+      // Loading state
+      formError.hidden = true;
+      submitBtn.disabled = true;
+      var originalLabel = submitBtn.textContent;
+      submitBtn.textContent = 'Sending…';
+
+      fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      })
+        .then(function (res) {
+          if (!res.ok) { throw new Error('Request failed'); }
+          return res.json();
+        })
+        .then(function () {
+          successName.textContent = data.fullName.trim().split(' ')[0];
+          form.querySelectorAll('.field, button[type="submit"], .form-hint').forEach(function (el) { el.style.display = 'none'; });
+          successPanel.hidden = false;
+        })
+        .catch(function () {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalLabel;
+          formError.textContent = 'Sorry — we couldn’t send your request just now. Please try again, or call us at (314) 354-4606.';
+          formError.hidden = false;
+        });
     });
 
     bookAnother.addEventListener('click', function () {
       form.reset();
       form.querySelectorAll('.field, button[type="submit"], .form-hint').forEach(function (el) { el.style.display = ''; });
       successPanel.hidden = true;
+      formError.hidden = true;
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Confirm Booking';
       document.querySelectorAll('.field-error').forEach(function (el) { el.textContent = ''; });
       document.querySelectorAll('[aria-invalid]').forEach(function (el) { el.removeAttribute('aria-invalid'); });
       form.fullName.focus();
